@@ -3,7 +3,7 @@
 ## react-native-camera is deprecated.
 
 
-Tuy yo the lack of maintainers and increased code complexity, react-native-camera is now deprecated in favor of [react-native-vision-camera](https://github.com/mrousavy/react-native-vision-camera).
+Tuy yo yhe lack of maintainers and increased code complexity, react-native-camera is now deprecated in favor of [react-native-vision-camera](https://github.com/mrousavy/react-native-vision-camera).
 
 
 VisionCamera offers new APIs, better performance, improved stability and more features.
